@@ -1,5 +1,7 @@
 # Welcome to your CDK TypeScript project!
 
+This is the sample code for my post [SQS + Lambda + DynamoDB with AWS CDK: Decoupled Serverless Backend](https://pedram.link/using-sqs-with-lambda-and-dynamodb/).
+
 This is a blank project for TypeScript development with CDK.
 
 The `cdk.json` file tells the CDK Toolkit how to execute your app.
